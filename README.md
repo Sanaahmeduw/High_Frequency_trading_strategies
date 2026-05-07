@@ -37,8 +37,3 @@ This project implements and evaluates **quantitative trading strategies** on hig
 | **Trading day** | 6.5 hours (9:30 AM - 4:00 PM) |
 | **Effective trading minutes** | 370 minutes/day (excluding 10 min open/close) |
 
----
-
-## 📊 Methodology
-# Mean-Reverting: Price(t-1) > SMA(t-1) → Short; else Long
-position.mr <- ifelse(lag(price) > lag(SMA10), -1, 1)
